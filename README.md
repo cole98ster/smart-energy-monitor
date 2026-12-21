@@ -50,6 +50,10 @@ R1 is in series with the positive load rail. R2 and R3 bring the shunt-terminal 
 
 The board uses 1.5 mm top-layer traces on the positive current path, separate sense taps from the shunt pads, and a bottom copper ground plane. The USB connection supplies logic power only.
 
+## Firmware
+
+[Build and flash the PlatformIO firmware](firmware/README.md). It streams calibrated voltage, current, load power and integrated energy over USB serial at a one-second interval, handles I²C faults, and excludes missing intervals from accumulated energy. The firmware compiles for a classic ESP32 DevKitC, and host-side C++ tests verify register conversion and integration logic.
+
 ## Validation and status
 
 The Rev A schematic and PCB were developed with AI assistance and checked in KiCad 10.0.7. The schematic has zero ERC violations. Board DRC has zero violations, zero unconnected pads and zero schematic-parity issues. The render is generated from CAD. The design has yet to be fabricated, assembled or characterized on a bench.
