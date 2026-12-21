@@ -1,0 +1,5 @@
+pcb_revision,firmware_commit,meter_model,ambient_c,test_id,supply_v,load_ohm,meter_voltage_v,meter_current_a,monitor_voltage_mean_v,monitor_current_mean_a,monitor_voltage_sd_v,monitor_current_sd_a,monitor_energy_wh,elapsed_s,pass,notes
+A,,,,1,5,47,,,,,,,,,,
+A,,,,2,5,22,,,,,,,,,,
+A,,,,3,5,10,,,,,,,,,,
+A,,,,4,12,15,,,,,,,,,,
