@@ -1,0 +1,11 @@
+.pio/
+.venv/
+__pycache__/
+*.pyc
+*.exe
+*.kicad_prl
+*.lck
+*.bak
+*.kicad_pro-bak
+logs/
+hardware/netlist.xml

@@ -1,0 +1,21 @@
+Reference,Quantity,Value,Package or specification,Manufacturer part or selection guidance
+U1,1,INA219B,SOIC-8 3.9x4.9mm 1.27mm pitch,Texas Instruments INA219BID or INA219BIDR
+R1,1,0.100 ohm 1% 1W,2512 metal-element current sense,Vishay WSL2512R1000FEA
+R2 R3,2,10 ohm 1% 0.125W,0805 thick film,Any reputable matching 0805 resistor
+R4 R5,2,4.7 kohm 1% 0.125W,0805 thick film,Any reputable matching 0805 resistor
+C1,1,100 nF 16V or higher,X7R 0805 ceramic,Any reputable matching 0805 MLCC
+J1 J2,2,2-position screw terminal,5.08mm pitch horizontal through-hole,Phoenix Contact 1715721
+J3,1,4-pin header,2.54mm male through-hole 1x4,Standard breakaway male pin header
+PCB,1,Rev A energy monitor,51x44mm FR-4 2-layer 1.6mm 1oz copper,Order from hardware/fabrication.zip
+External,1,ESP32-DevKitC V4,ESP32-WROOM-32E development board,Espressif ESP32-DevKitC V4 or matching classic ESP32
+External,1,USB data cable,Matches development board,USB connection powers ESP32 only
+External,4,Logic jumpers,Short female-to-female jumpers,Connect J3 to ESP32
+External,1,Isolated current-limited DC bench supply,0-12V adjustable 1A maximum,Required for commissioning
+External,1,Inline fuse and holder,1A rated at 12V DC or higher,Install in positive supply lead
+External,1,Wire,Insulated 22 AWG or heavier,Supply and load leads
+External,1,Nonconductive tray or enclosure,Ventilated with insulated mounting,Keep exposed conductors covered
+Test,1,47 ohm 5W power resistor,Resistive test load,5V initial load
+Test,1,22 ohm 10W power resistor,Resistive test load,5V intermediate load
+Test,1,10 ohm 10W power resistor,Resistive test load,5V larger load
+Test,1,15 ohm 25W power resistor,Resistive test load,12V larger load
+Test,1,Digital multimeter,DC voltage and fused current input,Reference measurement and continuity
