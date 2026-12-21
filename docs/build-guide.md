@@ -85,6 +85,15 @@ Record 30 consecutive readings at each operating point after settling. Calculate
 
 ## 7. Record and extend
 
+Capture the actual serial output to a new CSV for your report. Close PlatformIO's serial monitor first so it does not occupy the serial port. Run these commands from the repository root, substituting your ESP32 port:
+
+```bash
+python -m pip install -r tools/requirements.txt
+python tools/log_serial.py COM5 measurements.csv
+```
+
+Stop with Ctrl+C. The logger adds a UTC receive time, saves normal and fault rows, and refuses to overwrite an existing file. Use the included [test record template](test-record-template.csv) for the measurements and acceptance results. Preserve the raw serial CSV separately.
+
 Photograph the assembled board, record the PCB revision, component lot or part, supply setup, test loads, firmware commit SHA, meter model, ambient temperature and each acceptance result. Include failures and the corrective change in the record.
 
 Initial firmware energy is accumulated in RAM after startup and is lost on reset. It calculates net energy with signed current. Future revisions can add data persistence, Wi-Fi/MQTT, a display, protection and formal thermal characterization.
