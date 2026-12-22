@@ -63,7 +63,7 @@ Switch off USB and the bench supply before wiring J1 and J2. Start at 5 V with a
 The following predictions assume the indicated resistor and supply voltage are exact and ignore lead/connector losses. Actual acceptance is based on your DMM reference.
 
 | Step | Supply | Load / minimum resistor rating | Predicted load current | Predicted load voltage | Predicted load power | Supply limit |
-| --- | ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| --- | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | 5 V | 47 Ω / 5 W | 0.106 A | 4.989 V | 0.529 W | 0.15 A |
 | 2 | 5 V | 22 Ω / 10 W | 0.226 A | 4.977 V | 1.126 W | 0.30 A |
 | 3 | 5 V | 10 Ω / 10 W | 0.495 A | 4.950 V | 2.451 W | 0.60 A |
